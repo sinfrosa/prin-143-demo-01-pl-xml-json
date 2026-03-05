@@ -1,7 +1,7 @@
 import py_serializable
 
 @py_serializable.serializable_class
-class Student:
+class Retail:
   def __init__(self, *, firstName: str, lastName: str, address: str, reason: str, expectation: str) -> None:
     self._firstName = firstName
     self._lastName = lastName

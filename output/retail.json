@@ -1,0 +1,8 @@
+{
+    "category": "Confectionery",
+    "description": "Delicious chocolate bar with a smooth texture.",
+    "price": 80.99,
+    "productID": 12345,
+    "productName": "Chocolate Bar",
+    "stock": 100
+}

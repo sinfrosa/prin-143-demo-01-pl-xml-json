@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<retail>
+	<category>Confectionery</category>
+	<description>Delicious chocolate bar with a smooth texture.</description>
+	<price>80.99</price>
+	<productID>12345</productID>
+	<productName>Chocolate Bar</productName>
+	<stock>100</stock>
+</retail>

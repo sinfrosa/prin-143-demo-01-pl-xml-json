@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<bankingFinancialRecords>
+	<amount>1000000000.0</amount>
+	<clientName>Clark Danielle Galvez</clientName>
+	<contactNo>9123456789</contactNo>
+	<date>2025-4-5</date>
+	<referenceID>9098761327</referenceID>
+	<transactionType>Deposit</transactionType>
+</bankingFinancialRecords>

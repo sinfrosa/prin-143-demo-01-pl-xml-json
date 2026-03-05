@@ -1,5 +1,10 @@
 from models.student import Student
 from models.subject import Subject
+from models.retail import Retail
+from models.recordmanagement import RecordManagement
+from models.governmentservices import GovernmentServices
+from models.entertainment import Entertainment
+from models.bankingfinancialrecords import BankingFinancialRecords
 from utilities.utilities import write_to_json, write_to_xml
 
 subject = Subject(code = "PRIN143", students=[
@@ -48,3 +53,34 @@ fileName = subject.__class__.__name__.lower()
 
 write_to_xml(subject.as_xml(), fileName)
 write_to_json(subject.as_json(), fileName)
+
+retail = Retail(ProductName="Chocolate Bar", ProductID=12345, Price=80.99, Description="Delicious chocolate bar with a smooth texture.", Category="Confectionery", Stock=100)
+fileName = retail.__class__.__name__.lower()
+
+write_to_xml(retail.as_xml(), fileName)
+write_to_json(retail.as_json(), fileName)
+
+
+recordmanagement = RecordManagement(StudentName="Juliana Marie Martinez", StudentID=202331999, Age=21, CourseYearSection="BSIT-2A", Department="Accountancy, Management, Technology")
+fileName = recordmanagement.__class__.__name__.lower()
+
+write_to_xml(recordmanagement.as_xml(), fileName)
+write_to_json(recordmanagement.as_json(), fileName)
+
+governmentservices = GovernmentServices(Name="Hershey Baobao Manansala", Age=17, Address="City of Malolos, Bulacan", Position="SK Chairman", Partylist="AW AW PARTYLIST", Platform="Dog Food and Cat Food for Everyone!")
+fileName = governmentservices.__class__.__name__.lower()
+
+write_to_xml(governmentservices.as_xml(), fileName)
+write_to_json(governmentservices.as_json(), fileName)
+
+entertainment = Entertainment(MovieName="Charlie and the Chocolate Factory", MovieID=42678973, Rating=5.0/5.0, Synopsis="A whimsical tale of a young boy who wins a tour of Willy Wonka's factory.", Category="Family")
+fileName = entertainment.__class__.__name__.lower()
+
+write_to_xml(entertainment.as_xml(), fileName)
+write_to_json(entertainment.as_json(), fileName)
+
+bankingfinancialrecords = BankingFinancialRecords(ClientName="Clark Danielle Galvez", ContactNo=9123456789, Date="2025-4-5", TransactionType="Deposit", Amount=1000000000.00, ReferenceID=9098761327)
+fileName = bankingfinancialrecords.__class__.__name__.lower()
+
+write_to_xml(bankingfinancialrecords.as_xml(), fileName)
+write_to_json(bankingfinancialrecords.as_json(), fileName)
